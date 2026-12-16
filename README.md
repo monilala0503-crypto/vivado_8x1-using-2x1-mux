@@ -1,6 +1,6 @@
 ## vivado_8x1-using-2x1-mux
-## REG NUM :
-## NAME :
+## REG NUM : 212226370002
+## NAME : MONIKA P
 ## EXPERIMENT – 1  Design and Implementation of 8×1 Multiplexer Using 2×1 Multiplexers
 
 ## AIM
@@ -125,6 +125,7 @@ Program Boolean Board
 Change switches and verify LED output
 
 ## OUTPUT
+<img width="520" height="278" alt="image" src="https://github.com/user-attachments/assets/f8f90beb-f304-4c62-9f89-b6504b4cd1be" />
 
 ## RESULT
 The 8×1 multiplexer was successfully designed using 2×1 multiplexers, simulated in Vivado, and implemented on the Boolean Board (Spartan-7).
